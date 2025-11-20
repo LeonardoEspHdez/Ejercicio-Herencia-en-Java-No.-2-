@@ -101,10 +101,10 @@ public class Producto {
     public String toString() {
         return String.format(
                 "%s: %s%n%s: %s%n%s: %s%n%s: %d%n%s: %.2f",
-                "Clave", clave,
+                "Clave del producto", clave,
                 "Nombre del producto", nombreProducto,
                 "Fecha de caducidad", fechaCaducidad,
-                "Número de lote", numeroLote,
+                "Numero de lote", numeroLote,
                 "Precio de venta", precioVenta);
     }
 

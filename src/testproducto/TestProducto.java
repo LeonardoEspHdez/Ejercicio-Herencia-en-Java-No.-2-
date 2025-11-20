@@ -23,6 +23,13 @@ public class TestProducto {
         
         // Imprimiendo los datos del producto Fresco
         System.out.println("\nDatos del producto fresco:\n" + productoFresco.toString());
+        
+        // Prueba de la subclase ProductoRefrigerado
+        ProductoRefrigerado productoRefrigerado = new ProductoRefrigerado(
+        "4578102", "Camaron", "28/11/2025", 18, 200.50, "12F85");
+        
+        // Imprimiendo los datos del producto Fresco
+        System.out.println("\nDatos del producto refrigerado:\n" + productoRefrigerado.toString());
     }
     
 }

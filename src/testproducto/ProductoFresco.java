@@ -66,8 +66,7 @@ public class ProductoFresco extends Producto {
                 "Numero de lote", getNumeroLote(),
                 "Precio de venta", getPrecioVenta(),
                 "Fecha de envasado", fechaEnvasado,
-                "Pais de origen", paisOrigen
-        );
+                "Pais de origen", paisOrigen);
     }
 
 }

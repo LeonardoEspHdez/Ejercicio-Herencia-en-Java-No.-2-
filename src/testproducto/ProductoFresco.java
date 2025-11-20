@@ -20,36 +20,38 @@ public class ProductoFresco extends Producto {
         // llamada explícita al constructor de la superclase Producto
         super(clave, nombreProducto, fechaCaducidad, numeroLote, precioVenta);
         
+        // Inicializo los campos
         this.fechaEnvasado = fechaEnvasado;
         this.paisOrigen = paisOrigen;
     }
 
     /**
-     * @return the fechaEnvasado Retorna la fecha en que fue envasado el
-     * producto
+     * @return the fechaEnvasado 
+     * Retorna la fecha en que fue envasado el producto
      */
     public String getFechaEnvasado() {
         return fechaEnvasado;
     }
 
     /**
-     * @param fechaEnvasado the fechaEnvasado to set Método para establecer en
-     * que fecha fue envasado
+     * @param fechaEnvasado the fechaEnvasado to set 
+     * Método para establecer en que fecha fue envasado
      */
     public void setFechaEnvasado(String fechaEnvasado) {
         this.fechaEnvasado = fechaEnvasado;
     }
 
     /**
-     * @return the paisOrigen Retorna el país de origen del producto
+     * @return the paisOrigen
+     * Retorna el país de origen del producto
      */
     public String getPaisOrigen() {
         return paisOrigen;
     }
 
     /**
-     * @param paisOrigen the paisOrigen to set Método para establecer el país en
-     * que fue hecho el producto
+     * @param paisOrigen the paisOrigen to set 
+     * Método para establecer el país en que fue hecho el producto
      */
     public void setPaisOrigen(String paisOrigen) {
         this.paisOrigen = paisOrigen;

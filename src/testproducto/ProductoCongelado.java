@@ -23,16 +23,16 @@ public class ProductoCongelado extends Producto {
     }
 
     /**
-     * @return the temperaturaCongelacion Retorna la temperatura recomendada de
-     * congelación
+     * @return the temperaturaCongelacion 
+     * Retorna la temperatura recomendada de congelación
      */
     public double getTemperaturaCongelacion() {
         return temperaturaCongelacion;
     }
 
     /**
-     * @param temperaturaCongelacion the temperaturaCongelacion to set Con este
-     * método establecemos la temperatura recomendada de congelación y además
+     * @param temperaturaCongelacion the temperaturaCongelacion to set
+     * Con este método establecemos la temperatura recomendada de congelación y además
      * hacemos una verificación de si la temperatura ingresada es menor o igual
      * a 0.
      */

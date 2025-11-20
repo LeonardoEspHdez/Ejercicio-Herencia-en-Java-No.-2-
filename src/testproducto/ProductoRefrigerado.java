@@ -22,16 +22,16 @@ public class ProductoRefrigerado extends Producto {
     }
 
     /**
-     * @return the codigoOrganismo Retorna el código del organismo de
-     * supervisión alimentaria
+     * @return the codigoOrganismo 
+     * Retorna el código del organismo de supervisión alimentaria
      */
     public String getCodigoOrganismo() {
         return codigoOrganismo;
     }
 
     /**
-     * @param codigoOrganismo the codigoOrganismo to set Permite establecer el
-     * código del organismo de supervisión alimentaria
+     * @param codigoOrganismo the codigoOrganismo to set 
+     * Permite establecer el código del organismo de supervisión alimentaria
      */
     public void setCodigoOrganismo(String codigoOrganismo) {
         this.codigoOrganismo = codigoOrganismo;

@@ -2,7 +2,9 @@ package testproducto;
 
 /**
  *
- * @author Leonardo
+ * @author Leonardo Esparza Hernández v1.0 Fecha: 19/11/2025 Main principal
+ * Clase TestProducto donde se crea un objeto de cada una de las subclases
+ * y se muestren los datos de cada uno de los objetos creados.
  */
 public class TestProducto {
 

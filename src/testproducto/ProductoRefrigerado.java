@@ -11,7 +11,7 @@ public class ProductoRefrigerado extends Producto {
     // Campos especificos de esta clase
     private String codigoOrganismo;
 
-    // Creación de nuestro constructor con 
+    // Creación de nuestro constructor con seis argumentos
     public ProductoRefrigerado(String clave, String nombreProducto, String fechaCaducidad, int numeroLote, double precioVenta,
             String codigoOrganismo) {
 
